@@ -6,6 +6,9 @@ npm-debug.log*
 # Dependencies
 node_modules/
 
+# Environment
+.env
+
 # Build output
 dist/
 dist-ssr/
